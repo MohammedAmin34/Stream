@@ -1,0 +1,123 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #ff4d00;
+}
+
+nav {
+    background: yellow;
+    padding: 20px;
+    display: flex;
+    gap: 20px;
+    border-bottom: 5px solid red;
+}
+
+nav a {
+    background: #ffee33;
+    border: 2px solid orange;
+    padding: 10px 24px;
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    background: black;
+    color: white;
+}
+
+.main {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.sidebar {
+    width: 220px;
+}
+
+.box {
+    background: #1d1d1d;
+    border: 3px solid #ff6600;
+    padding: 20px;
+    color: white;
+}
+
+.box h2 {
+    color: #ffee33;
+    margin-bottom: 8px;
+}
+
+.box p {
+    font-size: 13px;
+    color: #aaa;
+    line-height: 1.6;
+}
+
+.content {
+    flex: 1;
+    background: black;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.Sub {
+    background: #1d1d1d;
+    border: 3px solid #ff6600;
+    padding: 20px;
+    color: white;
+}
+
+.Sub h2 {
+    color: #ffee33;
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.Sub .price {
+    color: #ff6600;
+    font-size: 28px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.Sub p {
+    font-size: 13px;
+    color: #aaa;
+    margin-bottom: 14px;
+    line-height: 1.6;
+}
+
+.Sub a {
+    background: #ff6600;
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.Sub a:hover {
+    background: #ffee33;
+    color: black;
+}
+
+@media(max-width: 900px) {
+    .main {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+    }
+    nav {
+        flex-wrap: wrap;
+    }
+}
